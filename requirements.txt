@@ -1,0 +1,5 @@
+streamlit
+transformers
+torch
+python-docx
+deep-translator
